@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title><%= title %> — Eco Project</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Eco Project</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/" class="nav-link<%= title === 'Home' ? ' nav-link--active' : '' %>">Home</a>
+        <a href="/projects" class="nav-link<%= title === 'Projects' ? ' nav-link--active' : '' %>">Projects</a>
+        <a href="/about" class="nav-link<%= title === 'About' ? ' nav-link--active' : '' %>">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <%- body %>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">&copy; <%= new Date().getFullYear() %> Eco Project. Environmental projects and initiatives.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/projects">Projects</a>
+        <a href="/about">About</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

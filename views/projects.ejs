@@ -1,0 +1,26 @@
+<article class="page projects-page">
+  <h1 class="page-title"><%= pageTitle %></h1>
+  <p class="lead">
+    Browse environmental projects and initiatives. Each card links to scope, status, and location.
+  </p>
+
+  <ul class="project-cards" role="list">
+    <% projects.forEach((project) => { %>
+    <li class="project-card">
+      <div class="project-card-header">
+        <span class="project-category"><%= project.category %></span>
+        <span class="project-status project-status--<%= project.status.toLowerCase().replace(/\s/g, '-') %>"><%= project.status %></span>
+      </div>
+      <h2 class="project-title"><%= project.title %></h2>
+      <p class="project-tagline"><%= project.tagline %></p>
+      <p class="project-description"><%= project.description %></p>
+      <dl class="project-meta">
+        <dt>Location</dt>
+        <dd><%= project.location %></dd>
+        <dt>Year</dt>
+        <dd><%= project.year %></dd>
+      </dl>
+    </li>
+    <% }); %>
+  </ul>
+</article>
